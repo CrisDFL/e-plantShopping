@@ -73,6 +73,17 @@ body {
     
     gap: 20px;
 }
+.title {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    
+}
+.title h1{
+    padding: 20px;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
 
 /* Pseudo-classes - Hover effect on product button */
 .product-card:hover {
